@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AguaHoje</string>
+    <string name="meta_diaria">Meta diária: 2000ml</string>
+    <string name="consumido">Consumido: %1$dml</string>
+    <string name="adicionar">+250 ml</string>
+    <string name="resetar">Resetar dia</string>
+    <string name="historico">Histórico</string>
+    <string name="sem_registros">Sem registros ainda</string>
+    <string name="detalhado_label">Histórico detalhado</string>
+</resources>

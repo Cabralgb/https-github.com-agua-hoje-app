@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/tvHistoricoTitle" android:text="@string/detalhado_label" android:textSize="20sp" android:layout_marginBottom="12dp"/>
+        <TextView android:id="@+id/tvHistorico" android:text="@string/sem_registros" android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
